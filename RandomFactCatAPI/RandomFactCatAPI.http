@@ -1,0 +1,6 @@
+@RandomFactCatAPI_HostAddress = http://localhost:5071
+
+GET {{RandomFactCatAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
